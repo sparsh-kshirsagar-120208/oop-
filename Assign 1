@@ -1,0 +1,44 @@
+include<iostream>
+using namespace std;
+class  book
+{
+ public:
+        int id;
+        string title;
+        float price;
+        string author;
+        void input()
+        {
+        cout<<"enter book title:";
+        cin>>title;
+
+        cout<<"enter book id:";
+        cin>>id;
+
+        cout<<"enter book price:";
+        cin>>price;
+
+        cout<<"enter book author:";
+        cin>>author;
+
+        }
+
+        void display()
+        {
+          cout<<" book details "<<endl;
+          cout<<" id  "<<endl;
+          cout<<"title:"<<title<<endl;
+         cout<<"author:"<<author<<endl;
+        cout<<"price:"<<price<<endl;
+        }
+};
+        int main()
+        {
+           book b1;
+          b1.input();
+          b1.display();
+
+           return 0;
+           }
+
+
