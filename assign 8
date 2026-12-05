@@ -3,7 +3,7 @@
 #include <string>
 using namespace std;
 
-// Base class
+
 class Person
 {
 protected:
@@ -27,7 +27,7 @@ public:
     }
 };
 
-// Derived class
+
 class Employee : public Person
 {
 protected:
@@ -55,7 +55,7 @@ public:
     }
 };
 
-// Derived class
+
 class Manager : public Employee
 {
 private:
@@ -83,7 +83,7 @@ public:
     }
 };
 
-// Main function
+
 int main()
 {
     Manager m;
