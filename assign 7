@@ -2,7 +2,7 @@
 #include <iostream>
 using namespace std;
 
-// Base class
+
 class Person
 {
 protected:
@@ -30,7 +30,7 @@ public:
    }
 };
 
-// Derived class
+
 class Student : public Person
 {
 private:
@@ -58,7 +58,7 @@ public:
  }
 };
 
-// Main function
+
 int main()
 {
     Student s;
