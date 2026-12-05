@@ -3,7 +3,7 @@
 #include <string>
 using namespace std;
 
-// Base class
+
 class Vehicle
 {
 protected:
@@ -55,7 +55,7 @@ public:
     }
 };
 
-// Derived class 2
+
 class Bike : public Vehicle
 {
 private:
@@ -83,7 +83,7 @@ public:
     }
 };
 
-// Main function
+
 int main()
 {
     Car c;
