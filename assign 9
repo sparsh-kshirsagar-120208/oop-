@@ -1,0 +1,105 @@
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+// Base class
+class Vehicle
+{
+protected:
+    string vehicleNo;
+    string brand;
+
+public:
+    void getVehicleDetails()
+    {
+        cout << "Enter Vehicle Number: ";
+        cin >> vehicleNo;
+
+        cout << "Enter Brand: ";
+        cin >> brand;
+    }
+
+    void displayVehicleDetails()
+    {
+        cout << "\nVehicle Number: " << vehicleNo;
+        cout << "\nBrand: " << brand;
+    }
+};
+
+// Derived class 1
+class Car : public Vehicle
+{
+private:
+    int seatingCapacity;
+    string fuelType;
+
+public:
+    void getCarDetails()
+    {
+        getVehicleDetails();
+
+        cout << "Enter Seating Capacity: ";
+        cin >> seatingCapacity;
+
+        cout << "Enter Fuel Type: ";
+        cin >> fuelType;
+    }
+
+    void displayCarDetails()
+    {
+        displayVehicleDetails();
+
+        cout << "\nSeating Capacity: " << seatingCapacity;
+        cout << "\nFuel Type: " << fuelType;
+    }
+};
+
+// Derived class 2
+class Bike : public Vehicle
+{
+private:
+    int engineCapacity;
+    string bikeType;
+
+public:
+    void getBikeDetails()
+    {
+        getVehicleDetails();
+
+        cout << "Enter Engine Capacity: ";
+        cin >> engineCapacity;
+
+        cout << "Enter Bike Type: ";
+        cin >> bikeType;
+    }
+
+    void displayBikeDetails()
+    {
+        displayVehicleDetails();
+
+        cout << "\nEngine Capacity: " << engineCapacity << " CC";
+        cout << "\nBike Type: " << bikeType;
+    }
+};
+
+// Main function
+int main()
+{
+    Car c;
+    Bike b;
+
+    cout << "\nEnter Car Details\n";
+    c.getCarDetails();
+
+    cout << "\nEnter Bike Details\n";
+    b.getBikeDetails();
+
+    cout << "\n--- Car Information ---\n";
+    c.displayCarDetails();
+
+    cout << "\n\n--- Bike Information ---\n";
+    b.displayBikeDetails();
+
+    return 0;
+}
